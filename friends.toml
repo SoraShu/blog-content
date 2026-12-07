@@ -9,7 +9,7 @@
 [hitsz-osa]
 name = "HITSZ 开源技术协会"
 url = "https://osa.moe"
-avatar = "https://osa.moe/lug-pub-logo.21c1e9e2.svg"
+avatar = "https://www.osa.moe/favicon.ico"
 description = "哈尔滨工业大学（深圳）学生中的 Linux 用户和开源软件爱好者自发组建的学生社团。"
 
 [congjyu]
@@ -22,14 +22,8 @@ description = """「致瞬息萬變，及亙古不變」
 [jyi2ya]
 name = "jyi2ya 的博客"
 url = "https://jyi2ya.github.io"
-avatar = "https://jyi2ya.github.io/icon192.png"
+avatar = "https://jyi2ya.github.io/favicon.ico"
 description = ""
-
-[capoo-fan]
-name = "潜伏"
-url = "https://capoo-fan.github.io/blog/"
-avatar = "https://capoo-fan.github.io/blog/img/avatar_hu878410226d6173bc342aa09895a2652c_10215_288x288_fill_q96_box_center.jpg"
-description = "浮沉随浪，只记今朝"
 
 [vaalacat]
 name = "Vaala Cat"
@@ -40,7 +34,7 @@ url = "https://vaala.cat"
 [yinmo]
 name = "YinMo19's Blog"
 description = "Rust, ARM ASM, and Mac."
-avatar = "https://blog.yinmo19.top/avatar_hu_c2ee574778e617fe.png"
+avatar = "https://blog.yinmo19.top/favicon-32x32.png"
 url = "https://blog.yinmo19.top"
 
 [IcyDesert]
