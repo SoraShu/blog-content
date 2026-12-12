@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="784" viewBox="0 0 576 588" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">Soul-DID 七层架构设想</title>
+  <desc id="desc">从底层的标识与解析，依次经过密钥生命周期与密码学敏捷性、认证与签署、属性背书与凭证、隐私与凭证出示、历史证据，到顶层的治理与信任策略。</desc>
+  <style>
+    .base { fill: #f9fbfd }
+    .band { fill: #edf3f9 }
+    .lines { fill: none; stroke: #91a4b7; stroke-width: 1.4 }
+    text { fill: #142e46; font: 600 24px Arial, sans-serif; text-anchor: middle }
+    .note { fill: #354f66; font: 20px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #182330 }
+      .band { fill: #202f3f }
+      .lines { stroke: #63768a }
+      text { fill: #f0f6ff }
+      .note { fill: #c5d4e6 }
+    }
+  </style>
+  <rect class="base" x="1" y="1" width="574" height="586" rx="7"/>
+  <path class="band" d="M1 84H575V168H1Z M1 252H575V336H1Z M1 420H575V504H1Z"/>
+  <g class="lines">
+    <rect x="1" y="1" width="574" height="586" rx="7"/>
+    <path d="M1 84H575 M1 168H575 M1 252H575 M1 336H575 M1 420H575 M1 504H575"/>
+  </g>
+  <g transform="translate(288 0)">
+    <text y="36">Governance &amp; Trust Policy</text>
+    <text y="65" class="note">信任策略、治理、争议处理</text>
+
+    <text y="120">Historical Evidence</text>
+    <text y="149" class="note">历史签名、时间证明、长期证据保护</text>
+
+    <text y="204">Privacy &amp; Presentation</text>
+    <text y="233" class="note">有限披露、零知识证明、不可关联性</text>
+
+    <text y="288">Attestation &amp; Credentials</text>
+    <text y="317" class="note">属性背书、凭证签发、凭证撤销</text>
+
+    <text y="372">Authentication &amp; Signing</text>
+    <text y="401" class="note">身份认证、个人签署、权力委托</text>
+
+    <text y="456">Key Lifecycle &amp; Crypto Agility</text>
+    <text y="485" class="note">密钥轮换、身份恢复、算法迁移</text>
+
+    <text y="540">Identifier &amp; Resolution</text>
+    <text y="569" class="note">自主标识、身份控制、身份解析</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="784" viewBox="0 0 576 588" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">A proposed seven-layer architecture for Soul-DID</title>
+  <desc id="desc">The layers, from bottom to top, cover identifiers and resolution, key management and cryptographic agility, authentication and signing, attestations and credentials, privacy and presentation, historical evidence, and governance and trust policy.</desc>
+  <style>
+    .base { fill: #f9fbfd }
+    .band { fill: #edf3f9 }
+    .lines { fill: none; stroke: #91a4b7; stroke-width: 1.4 }
+    text { fill: #142e46; font: 600 24px Arial, sans-serif; text-anchor: middle }
+    .note { fill: #354f66; font: 20px Arial, sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #182330 }
+      .band { fill: #202f3f }
+      .lines { stroke: #63768a }
+      text { fill: #f0f6ff }
+      .note { fill: #c5d4e6 }
+    }
+  </style>
+  <rect class="base" x="1" y="1" width="574" height="586" rx="7"/>
+  <path class="band" d="M1 84H575V168H1Z M1 252H575V336H1Z M1 420H575V504H1Z"/>
+  <g class="lines">
+    <rect x="1" y="1" width="574" height="586" rx="7"/>
+    <path d="M1 84H575 M1 168H575 M1 252H575 M1 336H575 M1 420H575 M1 504H575"/>
+  </g>
+  <g transform="translate(288 0)">
+    <text y="36">Governance &amp; Trust Policy</text>
+    <text y="65" class="note">Trust policies, governance, dispute resolution</text>
+
+    <text y="120">Historical Evidence</text>
+    <text y="149" class="note">Past signatures, timestamps, long-term preservation</text>
+
+    <text y="204">Privacy &amp; Presentation</text>
+    <text y="233" class="note">Limited disclosure, zero-knowledge proofs, unlinkability</text>
+
+    <text y="288">Attestation &amp; Credentials</text>
+    <text y="317" class="note">Attribute attestations, credential issuance and revocation</text>
+
+    <text y="372">Authentication &amp; Signing</text>
+    <text y="401" class="note">Authentication, personal signatures, delegation</text>
+
+    <text y="456">Key Lifecycle &amp; Crypto Agility</text>
+    <text y="485" class="note">Key rotation, identity recovery, algorithm migration</text>
+
+    <text y="540">Identifier &amp; Resolution</text>
+    <text y="569" class="note">Self-managed identifiers, identity control, resolution</text>
+  </g>
+</svg>
